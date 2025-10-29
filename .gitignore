@@ -14,3 +14,19 @@ data
 
 # Web vault
 web-vault
+
+# Vaultwarden SQLite DB
+sqlite:db.sqlite3
+sqlite:db.sqlite3-shm
+sqlite:db.sqlite3-wal
+
+# Vaultwarden data folder
+data/
+data/tmp/
+data/attachments/
+data/icon_cache/
+
+# OS / Editor 관련
+.DS_Store
+*.swp
+*.swo
